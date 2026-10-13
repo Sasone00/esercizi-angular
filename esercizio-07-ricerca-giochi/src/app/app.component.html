@@ -1,0 +1,12 @@
+<h1>
+  creare un array di videogiochi e permettere all'utente di effettuare una
+  ricerca con filter
+</h1>
+
+<input type="text" [(ngModel)]="ricercaGioco" placeholder="Cerca un gioco" />
+@for (gioc of giochiFiltrati; track gioc) {
+  <p>{{ gioc }}</p>
+}
+@if (giochiFiltrati.length == 0) {
+  <p>Siamo spiacenti, non è stato trovato alcun gioco</p>
+}

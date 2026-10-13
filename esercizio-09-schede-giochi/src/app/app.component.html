@@ -1,0 +1,12 @@
+<h1>Mostrare le info di un gioco come oggetto</h1>
+
+@for (gioco of videogiochi; track gioco; let i = $index) {
+  @if (gioco.visible == true) {
+    <div class="scheda">
+      <p>{{ gioco.nome }} {{ gioco.piattaforma }} {{ gioco.oreGiocate }}</p>
+      <button (click)="nascondiGioco(i)">Nascondi</button>
+    </div>
+  } @else {
+    <button (click)="mostraGioco(i)">Mostra</button>
+  }
+}

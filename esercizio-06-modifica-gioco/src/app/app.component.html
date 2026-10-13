@@ -1,0 +1,19 @@
+<h1>lista di giochi e possibiltà di modificare il nome</h1>
+
+@for (gioco of videogiochi; track gioco; let i = $index) {
+  @if (indiceInModifica != i) {
+    <div class="modifica">
+      <p>{{ gioco }}</p>
+      <button (click)="modificaGioco(i)" class="tastoModifica">Modifica</button>
+    </div>
+  } @else {
+    <input
+      type="text"
+      [(ngModel)]="giocoModificato"
+      placeholder="Nome gioco"
+      class="nomeGioco"
+    />
+    <button (click)="salvaModifica(i)" class="salva">Salva</button>
+    <button (click)="annullaModifica()" class="modifica">Annulla</button>
+  }
+}

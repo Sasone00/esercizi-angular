@@ -1,0 +1,8 @@
+<h1>
+  eliminare un videogioco da una lista con un bottone accanto ad ogni gioco
+</h1>
+
+@for (gioco of videogiochi; track gioco; let i = $index) {
+  <p>{{ gioco }}</p>
+  <button (click)="eliminaGioco(i)">Elimina</button>
+}

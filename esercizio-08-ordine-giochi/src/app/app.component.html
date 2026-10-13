@@ -1,0 +1,10 @@
+<h1>ordinamento di un array di videogiochi</h1>
+
+@for(gioco of videogiochi; track gioco){
+  <p>{{gioco}}</p>
+
+}
+
+<button (click)="ordineAZ()"> ordine A-Z</button>
+<button (click)="ordineZA()"> ordine Z-A</button>
+<button (click)="ripristinaPosizioni()"> Ripristina</button>

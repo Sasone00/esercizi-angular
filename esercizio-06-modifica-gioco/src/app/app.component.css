@@ -1,0 +1,23 @@
+.salva{
+    background-color:rgb(0, 255, 13);
+
+}
+
+.annulla{
+    background-color:rgb(255, 0, 0);
+
+}
+
+.nomeGioco{
+    display: block;
+}
+
+.modifica{
+    display: flex;
+}
+
+.tastoModifica{
+
+    height: 30px;
+    align-items: center;
+}

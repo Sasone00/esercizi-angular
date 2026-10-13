@@ -1,0 +1,9 @@
+<h1> lista di videogiochi con campo di testo per aggiungere un nuovo gioco </h1>    
+
+<input type="text" [(ngModel)]="newVideogioco" placeholder="Aggiungi un nuovo gioco">
+
+<button (click) = 'aggiungiVideogioco()'>Aggiungi</button>
+
+@for(gioco of videogiochi; track gioco) {
+    <p>{{gioco}}</p>
+}

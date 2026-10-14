@@ -1,0 +1,20 @@
+<h1>
+  mostrare i giochi e le ore giocate. Permettere anche di modificare le ore
+</h1>
+
+@for (gioco of videogiochi; track gioco; let i = $index) {
+  @if (giocoDaModificare != i) {
+    <div>
+      <img src="" />
+      <p>{{ gioco.nome }}: {{ gioco.oreGiocate }} ore</p>
+      <button (click)="modificaOrario(i)">Modifica ore</button>
+    </div>
+  }@else{
+    <div>
+    <p>{{ gioco.nome }}</p>
+    <input type="number" [(ngModel)]='orarioDaSalvare' placeholder="Inserire nuovo orario">
+    <button (click)="salvaOrario(i)">Salva</button>
+    <button (click)="annullaModifica()">Annulla</button>
+    </div>
+  }
+}

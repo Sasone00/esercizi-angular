@@ -1,0 +1,14 @@
+<h1>"Filtrare i giochi per piattaforma"</h1>
+
+<!--creare 3 tasti che permettano di visualizzare i giochi per piattafma-->
+<div>
+  <span>
+    @for (gioco of videogiochiDaVisualizzare; track gioco) {
+      <span> {{ gioco.nome }} {{ gioco.piattaforma }} </span>
+    }
+  </span>
+  <button (click)="mostraTutti()">Tutti</button>
+  <button (click)="mostraPs()">PlayStation</button>
+  <button (click)="mostraNintendo()">Nintendo</button>
+  <button (click)="mostraNessuno()">Nessuno</button>
+</div>

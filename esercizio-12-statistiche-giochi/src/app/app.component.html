@@ -1,0 +1,15 @@
+<h1>Mostriamo le statistiche generali dei videogiochi</h1>
+
+@for(gioco of videogiochi; track gioco){
+  <p>{{gioco.nome}} ore: {{gioco.oreGiocate}}</p>
+}
+
+<h2>STATISTICHE</h2>
+<div>
+
+  <p>Giochi posseduti: {{videogiochi.length}}</p>
+  <p>Ore totali giocate: {{oreTotali}}</p>
+  <p>Media ore per gioco: {{mediaOre}}</p>
+  <p>Gioco più giocato: {{giocoPiuGiocato.nome}}</p>
+
+</div>

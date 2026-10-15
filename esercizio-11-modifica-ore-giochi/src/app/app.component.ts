@@ -20,11 +20,7 @@ export class AppComponent {
     { nome: 'Cuphead', piattaforma: 'Nintendo', oreGiocate: 25 },
     { nome: 'Spider-Man', piattaforma: 'PlayStation', oreGiocate: 34 },
     { nome: 'Zelda', piattaforma: 'Nintendo', oreGiocate: 51 },
-    {
-      nome: 'Horizon: forbidden west',
-      piattaforma: 'PlayStation',
-      oreGiocate: 25,
-    },
+    { nome: 'Horizon: forbidden west', piattaforma: 'PlayStation', oreGiocate: 25 },
   ];
 
   modificaOrario(i: number) {

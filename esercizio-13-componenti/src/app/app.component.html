@@ -1,0 +1,39 @@
+<!-- 
+<h1>creo un componente scheda gioco</h1>
+@for (gioco of videogiochi; track gioco.nome) {
+  <app-scheda-gioco
+    [nome]="gioco.nome"
+    [piattaforma]="gioco.piattaforma"
+    [oreGiocate]="gioco.oreGiocate"
+  >
+  </app-scheda-gioco>
+}
+ -->
+
+<main class="libreria">
+  <header class="intestazione">
+    <div class="icona-titolo">🎮</div>
+    <div>
+      <p class="sottotitolo">LA TUA COLLEZIONE</p>
+      <h1>Game Library</h1>
+      <p class="descrizione">Tutti i tuoi giochi, un unico posto.</p>
+    </div>
+  </header>
+
+  <section class="contenuto">
+    <div class="titolo-sezione">
+      <h2>I miei videogiochi</h2>
+      <span class="contatore">{{ videogiochi.length }} giochi</span>
+    </div>
+
+    <div class="griglia-giochi">
+      @for (gioco of videogiochi; track gioco.nome) {
+        <app-scheda-gioco
+          [nome]="gioco.nome"
+          [piattaforma]="gioco.piattaforma"
+          [oreGiocate]="gioco.oreGiocate">
+        </app-scheda-gioco>
+      }
+    </div>
+  </section>
+</main>

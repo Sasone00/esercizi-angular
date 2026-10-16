@@ -1,0 +1,34 @@
+<!-- <div class="scheda">
+  <h2>{{ nome }}</h2>
+  <p>Piattaforma: {{ piattaforma }}</p>
+  <p>Ore giocate: {{ oreGiocate }}</p>
+</div>
+ -->
+
+<article class="scheda">
+  <div class="copertina">
+    <span class="icona-gioco">🎮</span>
+    <span class="etichetta">NELLA LIBRERIA</span>
+  </div>
+
+  <div class="dettagli">
+    <h3>{{ nome }}</h3>
+
+    <span
+      class="piattaforma"
+      [class.playstation]="piattaforma === 'PlayStation'"
+      [class.nintendo]="piattaforma === 'Nintendo'">
+      {{ piattaforma }}
+    </span>
+
+    <div class="separatore"></div>
+
+    <div class="statistiche">
+      <div class="icona-ore">◷</div>
+      <div>
+        <p class="etichetta-ore">Tempo di gioco</p>
+        <p class="ore">{{ oreGiocate }} <span>ore</span></p>
+      </div>
+    </div>
+  </div>
+</article>

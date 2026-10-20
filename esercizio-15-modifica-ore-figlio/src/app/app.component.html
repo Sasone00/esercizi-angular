@@ -1,0 +1,13 @@
+@for(gioco of videogiochi; track gioco.nome; let i = $index){
+  <app-scheda-gioco
+  [nome]="gioco.nome"
+  [piattaforma]="gioco.piattaforma"
+  [oreGiocate]="gioco.oreGiocate"
+  [indice]="i"
+  (rimuovi)="rimuoviGioco($event)"
+  (aggiungi)="aggiungiOra($event)">
+
+
+  </app-scheda-gioco>
+
+}
